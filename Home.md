@@ -11,8 +11,8 @@ Also, I wanted something to practice my pixel art skills on.
 * Minecolonies (which makes sense, considering I'm one of their artists)
 * Ancient Warfare 2
 * Quark and Charm
-* Astral Sorcery - Mostly, I'd love to make marble variants to go with Quarks marble.
-* Thaumcraft 6
+* Astral Sorcery - Mostly, I'd love to make marble variants to go with Quarks marble. AS also has black marble.
+* Thaumcraft 6 - mainly woods and the Amber, Ancient, Arcane, and Eldritch blocks.
 * Rustic
 * Dark Roleplay Medieval
 * Embers
@@ -20,15 +20,8 @@ Also, I wanted something to practice my pixel art skills on.
 * Artisan Worktables - I'd love to see if I could make the models more unique. I'm not sure if its possible.
 
 ## What probably won't be added
-* Biomes O' Plenty - as much as I like BoP... 5000 dirts. Elventy billion flowers...
+* **Biomes O' Plenty** - as much as I like BoP... 5000 dirts. Eleventy billion flowers...
+* **Chisel** - I might reconsider this. I'd started Chisel textures at one point, but there were just so many.
 
 ## Current Status
-Pack is still heavily a work-in-progress.
-
-### Basegame
-Roughly 63% of the base Minecraft blocks are textured, though several need re-working - especially the flowers. Most have placeholder colors selected while I test them in various biomes.
-
-### Mods
-* Quark: Limestone and Marble started, some of the stones also started. Needs heavy reworking, they are based on textures I made about a year ago and no longer fit the pack style.
-* Minecolonies: Semi-ashamed to admit that I haven't quite started to work on our blocks, though thats because I'm currently working on new colonist models and skins for the actual mod, as well as a couple of items and... new furniture models and textures. There need to be 50 hours in a day.
-* Rustic: Slate textures 66% complete. I overlooked the Roof and Tile textures when I made them, somehow.
+Pack is still heavily a work-in-progress. See the ToDo page for more detail.
