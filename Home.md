@@ -15,6 +15,7 @@ Also, I wanted something to practice my pixel art skills on.
 * Thaumcraft 6 - mainly woods and the Amber, Ancient, Arcane, and Eldritch blocks.
 * Rustic
 * Dark Roleplay Medieval
+  * Mostly, the clean planks, the shingles, the ores
 * Embers
 * Traverse - which shouldn't take long, considering
 * Artisan Worktables - I'd love to see if I could make the models more unique. I'm not sure if its possible.
