@@ -20,7 +20,7 @@ Also, I wanted something to practice my pixel art skills on.
 * Artisan Worktables - I'd love to see if I could make the models more unique. I'm not sure if its possible.
 
 ## What probably won't be added
-* Biomes O' Plenty - as much as I like BoP... 5000 dirts.
+* Biomes O' Plenty - as much as I like BoP... 5000 dirts. Elventy billion flowers...
 
 ## Current Status
 Pack is still heavily a work-in-progress.
